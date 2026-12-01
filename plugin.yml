@@ -1,0 +1,9 @@
+name: ColdPickaxe
+version: 1.0
+main: com.example.coldpickaxe.Main
+api-version: '1.21'
+commands:
+  customitem:
+    description: Give custom items
+    usage: /customitem give <itemname>
+    permission: customitem.give
